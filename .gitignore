@@ -1,0 +1,18 @@
+# Python 缓存文件
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 本地运行数据
+tasks.json
+*.log
+
+# IDE 配置
+.vscode/
+.idea/
