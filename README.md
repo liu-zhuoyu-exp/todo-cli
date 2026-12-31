@@ -20,6 +20,15 @@
 
 ## 安装与运行
 
+- 运行命令：
+- python todo.py add "完成开源实践报告"
+- python todo.py list
+- python todo.py list --status todo
+- python todo.py list --status done
+- python todo.py done 1
+- python todo.py delete 1
+- 运行单元测试：
+- python test_todo.py
 克隆仓库：
 
 ```bash
